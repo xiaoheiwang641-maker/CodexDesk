@@ -1,0 +1,6 @@
+# This repository distributes documentation only. Upload binaries via Releases.
+*
+!/.gitignore
+!/README.md
+!/GUIDE.md
+!/dashboard.png
